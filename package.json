@@ -7,7 +7,7 @@
     "start": "node botplug.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.0",
+    "@whiskeysockets/baileys": "latest",
     "mongodb": "^6.12.0"
   }
 }
